@@ -8,6 +8,11 @@ A single Terraform file that stands up a small, complete AWS network from nothin
 
 > Built while following a guided Terraform course; written out by hand to learn how the pieces of an AWS network fit together.
 
+<p align="center">
+  <a href="docs/demo.mp4"><img src="docs/demo.gif" alt="Demo: main.tf builds a VPC, subnet, gateway, routes, security group and EC2, then serves a web page at the Elastic IP" width="800"></a>
+  <br><sub>▶ Click for the full video with sound</sub>
+</p>
+
 ## What gets built
 
 ```mermaid
