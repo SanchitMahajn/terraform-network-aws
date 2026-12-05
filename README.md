@@ -8,8 +8,6 @@ A single Terraform file that stands up a small, complete AWS network from nothin
 
 > Built while following a guided Terraform course; written out by hand to learn how the pieces of an AWS network fit together.
 
-<!-- DEMO: replace with a Recordly recording of terraform apply → browser hitting the Elastic IP -->
-
 ## What gets built
 
 ```mermaid
